@@ -124,7 +124,7 @@ jobs:
         if git diff --cached --quiet; then
             echo "没有文件更改，跳过提交"
         else
-            git commit -m "Update To $(echo ${{ steps.getHash.outputs.commitHash }} | cut -c 1-8) @$(date +"%Y-%m-%d %H:%M:%S")"
+            git commit -m "Update to $(echo ${{ steps.getHash.outputs.commitHash }} | cut -c 1-8) @$(date +"%Y-%m-%d %H:%M:%S")"
         fi
 
     - name: Push changes
